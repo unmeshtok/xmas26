@@ -368,7 +368,7 @@ class TriviaGame:
         total = len(self.round)
         # All correct?
         if self.score >= TARGET_SCORE:
-            message = "Nice job! Here's your hint: The sum of the digits is 21, and none of them repeat."
+            message = "Nice job! Here's your hint: There are five digits to the code. The sum of the digits is 21, and none of them repeat."
         # At least 60% correct?
         else:
             message = f"Try again! You need {TARGET_SCORE} points."
