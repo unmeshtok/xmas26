@@ -37,9 +37,9 @@ QUESTIONS = [
     # Question about A Christmas Carol
     ("What is Scrooge's first name in 'A Christmas Carol'?",
      "Ebenezer", ["Ezekiel", "Edmund", "Elijah"]),
-    # REPLACE
-    ("How many reindeer pull the sleigh in 'A Visit from St. Nicholas'?",
-     "8", ["6", "9", "12"]),
+    # About the game
+    ("Who do you need to save the Christmas town from?",
+     "Krampus", ["Evil Santa Claus", "Mrs. Claus", "All the Naughty Children"]),
     # REPLACE
     ("Which reindeer is NOT named in 'A Visit from St. Nicholas'?",
      "Rudolph", ["Comet", "Cupid", "Vixen"]),
